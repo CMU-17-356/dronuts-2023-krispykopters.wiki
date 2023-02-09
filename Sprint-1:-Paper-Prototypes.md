@@ -15,6 +15,9 @@ Here are our paper prototypes:
 ### Brad Williams - bwillia2:
 ![employee_UI](https://user-images.githubusercontent.com/112515791/217893063-dd692d3d-0c06-4f1f-8d76-dd7d7f13fbc1.jpg)
 
+### Junhui Li - junhuil:
+![Page1](https://user-images.githubusercontent.com/60076016/217893662-bc3b7fec-4b7c-4dce-9ca7-bc053f9aa4d8.jpg)
+
 
 ## Customer UIs
 
@@ -31,4 +34,5 @@ Here are our paper prototypes:
 ### Brad Williams - 
 ![customer_UI](https://user-images.githubusercontent.com/112515791/217893318-7a232652-5eb1-4b6f-b0c6-d92bc3ed2a45.jpg)
 bwillia2:
+
 
