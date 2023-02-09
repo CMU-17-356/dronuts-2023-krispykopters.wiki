@@ -17,7 +17,8 @@ Here are our paper prototypes:
 
 ### Junhui Li - junhuil:
 ![Page1](https://user-images.githubusercontent.com/60076016/217893662-bc3b7fec-4b7c-4dce-9ca7-bc053f9aa4d8.jpg)
-
+![Page2](https://user-images.githubusercontent.com/60076016/217893900-b8225f2a-354c-4fb2-be91-28a73bc8051f.jpg)
+![Page3](https://user-images.githubusercontent.com/60076016/217893938-f981c47e-86ac-4b84-9f75-deae788fc143.jpg)
 
 ## Customer UIs
 
