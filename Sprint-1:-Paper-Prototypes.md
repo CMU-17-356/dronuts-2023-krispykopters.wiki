@@ -8,6 +8,9 @@ Here are our paper prototypes:
 ![766 HW-3](https://user-images.githubusercontent.com/2030323/217639229-f0fc78de-51c9-44ea-a9bc-8c7e52027f8e.jpg)
 ![766 HW-4](https://user-images.githubusercontent.com/2030323/217639239-8978ff69-2d84-4c20-a0a2-bc6df967ee0c.jpg)
 
+### Mahith Edula - medula:
+![paper prototypes1024_3](https://user-images.githubusercontent.com/79960304/217887357-a50b0eea-6870-451e-9102-77bd7cea7edb.jpg)
+![paper prototypes1024_4](https://user-images.githubusercontent.com/79960304/217887370-abf6e91d-a91d-4bdf-adae-6006bca59f44.jpg)
 
 ## Customer UIs
 
@@ -17,5 +20,8 @@ Here are our paper prototypes:
 ![766 HW-6](https://user-images.githubusercontent.com/2030323/217639256-d55353b6-bba8-4617-84b4-921dc61a015a.jpg)
 ![766 HW-7](https://user-images.githubusercontent.com/2030323/217639261-c10ab9d2-c4d4-4dc8-a0e0-5eff4bf29546.jpg)
 
+### Mahith Edula - medula:
+![paper prototypes1024_1](https://user-images.githubusercontent.com/79960304/217887084-e61d2915-f430-4e3f-9088-198d68c150ac.jpg)
+![paper prototypes1024_2](https://user-images.githubusercontent.com/79960304/217887294-d67897a6-143b-4343-8bfd-6589b9149b6c.jpg)
 
 
