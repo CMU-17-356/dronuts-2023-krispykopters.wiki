@@ -12,6 +12,10 @@ Here are our paper prototypes:
 ![paper prototypes1024_3](https://user-images.githubusercontent.com/79960304/217887357-a50b0eea-6870-451e-9102-77bd7cea7edb.jpg)
 ![paper prototypes1024_4](https://user-images.githubusercontent.com/79960304/217887370-abf6e91d-a91d-4bdf-adae-6006bca59f44.jpg)
 
+### Brad Williams - bwillia2:
+![employee_UI](https://user-images.githubusercontent.com/112515791/217893063-dd692d3d-0c06-4f1f-8d76-dd7d7f13fbc1.jpg)
+
+
 ## Customer UIs
 
 ### Jun Tao Luo - jtluo:
@@ -24,4 +28,7 @@ Here are our paper prototypes:
 ![paper prototypes1024_1](https://user-images.githubusercontent.com/79960304/217887084-e61d2915-f430-4e3f-9088-198d68c150ac.jpg)
 ![paper prototypes1024_2](https://user-images.githubusercontent.com/79960304/217887294-d67897a6-143b-4343-8bfd-6589b9149b6c.jpg)
 
+### Brad Williams - 
+![customer_UI](https://user-images.githubusercontent.com/112515791/217893318-7a232652-5eb1-4b6f-b0c6-d92bc3ed2a45.jpg)
+bwillia2:
 
