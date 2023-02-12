@@ -11,7 +11,7 @@
 
 ## Example
 
-```
+```json
 {
    "_id" : "5e1a0651741b255ddda996c4",
    "username": "username",
