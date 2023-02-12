@@ -34,7 +34,7 @@
 
 ## Example
 
-```
+```json
 {
    "_id" : "5e1a0651741b255ddda996c5",
    "price": 1.99,
@@ -60,7 +60,7 @@
 
 ## Example
 
-```
+```json
 {
    "_id" : "5e1a0651741b255ddda996c6",
    "name": "Drone 1",
@@ -73,7 +73,7 @@
 }
 ```
 
-```
+```json
 {
    "_id" : "5e1a0651741b255ddda996c6",
    "name": "Drone 1",
@@ -87,7 +87,7 @@
 }
 ```
 
-```
+```json
 {
    "_id" : "5e1a0651741b255ddda996c6",
    "name": "Drone 1",
@@ -115,7 +115,7 @@
 
 ## Example
 
-```
+```json
 {
    "_id" : "5e1a0651741b255ddda996c7",
    "customer" : "5e1a0651741b255ddda996c4",
@@ -144,7 +144,7 @@
 
 ## Example
 
-```
+```json
 {
    "_id" : "5e1a0651741b255ddda996c8",
    "name" : "5e1a0651741b255ddda996c4",
