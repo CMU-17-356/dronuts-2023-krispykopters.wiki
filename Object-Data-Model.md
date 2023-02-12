@@ -66,8 +66,8 @@
    "name": "Drone 1",
    "battery": 0.99,
    "location": {
-     lat: 40.440624,
-     long: -79.995888
+     "lat": 40.440624,
+     "long": -79.995888
    },
    "status": 3
 }
@@ -79,8 +79,8 @@
    "name": "Drone 1",
    "battery": 0.99,
    "location": {
-     lat: 40.440624,
-     long: -79.995888
+     "lat": 40.440624,
+     "long": -79.995888
    },
    "status": 1,
    "order": "5e1a0651741b255ddda996c7"
@@ -93,8 +93,8 @@
    "name": "Drone 1",
    "battery": 0.99,
    "location": {
-     lat: 40.440624,
-     long: -79.995888
+     "lat": 40.440624,
+     "long": -79.995888
    },
    "status": 2,
    "destination": "5e1a0651741b255ddda996c8"
@@ -121,8 +121,8 @@
    "customer" : "5e1a0651741b255ddda996c4",
    "donuts" : ["5e1a0651741b255ddda996c5"],
    "location": {
-     lat: 40.440624,
-     long: -79.995888
+     "lat": 40.440624,
+     "long": -79.995888
    },
    "order_time": "2012-04-23T18:25:43.511Z"
 }
@@ -151,8 +151,8 @@
    "password": "password",
    "drone_capacity": 3,
    "location": {
-     lat: 40.440624,
-     long: -79.995888
+     "lat": 40.440624,
+     "long": -79.995888
    },
    "donuts_stock" : ["5e1a0651741b255ddda996c5"],
    "bank_account": "BankAccountNumber"
