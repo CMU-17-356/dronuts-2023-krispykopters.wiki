@@ -28,7 +28,7 @@
    "price" : Number,       // Price of the donut
    "count" : Number,       // Count of donuts
    "image_path" : Buffer,  // Path to image of the donut
-   "display_name" : String // String
+   "name" : String         // String
 }
 ```
 
@@ -40,7 +40,7 @@
    "price": 1.99,
    "count": 1,
    "image_path": "./path/to/image",
-   "display_name": "Plain"
+   "name": "Plain"
 }
 ```
 
@@ -52,7 +52,7 @@
    "name" : String,        // UNIQUE, URL-SAFE
    "battery" : Number,     // Battery level 0.0 - 1.0
    "location" : Coord,     // Coordinates representing current map coordinates
-   "status" : String,      // Possible values:  idle(0), out_for_delivery(1), returning_to_store(2), recharging(3)
+   "status" : Number,      // Possible values:  idle(0), out_for_delivery(1), returning_to_store(2), recharging(3)
    "order" : ?Order,       // Reference to Order if out for delivery, else empty
    "destination" : ?Store  // Reference to Store if returning to store, else empty
 }
