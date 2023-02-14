@@ -19,6 +19,10 @@ Here are our paper prototypes:
 ![Owner_Order_1](https://user-images.githubusercontent.com/92981525/217901252-b96432d8-6848-46c5-b525-7b00743103b3.jpg)
 ![Owner_Order_2](https://user-images.githubusercontent.com/92981525/217901297-2b570a90-d8ed-4572-9f4c-a50266fd48db.jpg)
 
+### Junhui Li - junhuil
+![Page1](https://user-images.githubusercontent.com/60076016/218836187-5c6256f9-4711-4f70-862a-9625000e642a.jpg)
+![Page2](https://user-images.githubusercontent.com/60076016/218836199-365f7b75-a338-4b31-bef5-cd03b55a34c0.jpg)
+![Page3](https://user-images.githubusercontent.com/60076016/218836211-710c927f-6cc2-4b69-9d27-42fc33852a2c.jpg)
 
 ## Customer UIs
 
@@ -40,6 +44,12 @@ bwillia2:
 ![User_Index](https://user-images.githubusercontent.com/92981525/217901375-fa339df9-f30c-44ba-b0ef-7f949eae9163.jpg)
 ![User_Order_2](https://user-images.githubusercontent.com/92981525/217901406-8793c12f-2bf1-4970-adf6-e195a46e8ec8.jpg)
 ![User_Order](https://user-images.githubusercontent.com/92981525/217901443-cf94a12f-2638-4e34-86d5-db771afd3048.jpg)
+
+### Junhui Li - junhuil
+![Page4](https://user-images.githubusercontent.com/60076016/218836016-1f6e10e6-b1c0-45b4-bfa9-81dc11110bde.jpg)
+![Page5](https://user-images.githubusercontent.com/60076016/218836037-2626ea68-2a53-4b62-88fb-0c388449a005.jpg)
+![Page6](https://user-images.githubusercontent.com/60076016/218836056-a1c765aa-38de-4afd-8068-7ffd584d40ba.jpg)
+
 
 ## Final Synthesized Designs
 
