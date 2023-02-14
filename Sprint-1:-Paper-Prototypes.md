@@ -41,3 +41,10 @@ bwillia2:
 ![User_Order_2](https://user-images.githubusercontent.com/92981525/217901406-8793c12f-2bf1-4970-adf6-e195a46e8ec8.jpg)
 ![User_Order](https://user-images.githubusercontent.com/92981525/217901443-cf94a12f-2638-4e34-86d5-db771afd3048.jpg)
 
+## Final Synthesized Designs
+
+### Customer Page
+![IMG-0452](https://user-images.githubusercontent.com/79960304/218801465-545c2385-c4c1-4a73-b9d0-3dbfdd4541b6.jpg)
+
+### Employee Page
+![IMG-0453](https://user-images.githubusercontent.com/79960304/218801492-a760d0d5-1240-447d-9da1-1c7073e86cc2.jpg)
