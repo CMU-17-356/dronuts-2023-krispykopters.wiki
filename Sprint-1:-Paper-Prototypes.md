@@ -16,8 +16,10 @@ Here are our paper prototypes:
 ![employee_UI](https://user-images.githubusercontent.com/112515791/217893063-dd692d3d-0c06-4f1f-8d76-dd7d7f13fbc1.jpg)
 
 ### Joseph Liao - jianxian:
-![Owner_Order_1](https://user-images.githubusercontent.com/92981525/217901252-b96432d8-6848-46c5-b525-7b00743103b3.jpg)
-![Owner_Order_2](https://user-images.githubusercontent.com/92981525/217901297-2b570a90-d8ed-4572-9f4c-a50266fd48db.jpg)
+<img width="969" alt="Screen Shot 2023-02-16 at 9 30 16 PM" src="https://user-images.githubusercontent.com/92981525/219534586-1c45e9b3-f619-439c-be3d-087b49f1ee48.png">
+<img width="951" alt="Screen Shot 2023-02-16 at 9 30 39 PM" src="https://user-images.githubusercontent.com/92981525/219534648-97a83578-570b-46b4-a108-fec11b6f26e0.png">
+<img width="912" alt="Screen Shot 2023-02-16 at 9 30 47 PM" src="https://user-images.githubusercontent.com/92981525/219534673-df2e818e-5597-42a7-b37a-e802978c4075.png">
+
 
 ### Junhui Li - junhuil
 ![Page1](https://user-images.githubusercontent.com/60076016/218836187-5c6256f9-4711-4f70-862a-9625000e642a.jpg)
@@ -41,9 +43,9 @@ Here are our paper prototypes:
 bwillia2:
 
 ### Joseph Liao:
-![User_Index](https://user-images.githubusercontent.com/92981525/217901375-fa339df9-f30c-44ba-b0ef-7f949eae9163.jpg)
-![User_Order_2](https://user-images.githubusercontent.com/92981525/217901406-8793c12f-2bf1-4970-adf6-e195a46e8ec8.jpg)
-![User_Order](https://user-images.githubusercontent.com/92981525/217901443-cf94a12f-2638-4e34-86d5-db771afd3048.jpg)
+<img width="948" alt="Screen Shot 2023-02-16 at 9 30 55 PM" src="https://user-images.githubusercontent.com/92981525/219534722-e0de9690-5444-4ea3-80b2-e43ee3cfab09.png">
+<img width="964" alt="Screen Shot 2023-02-16 at 9 31 03 PM" src="https://user-images.githubusercontent.com/92981525/219534738-239a05a4-583b-41e8-94f7-c4d46c210036.png">
+
 
 ### Junhui Li - junhuil
 ![Page4](https://user-images.githubusercontent.com/60076016/218836016-1f6e10e6-b1c0-45b4-bfa9-81dc11110bde.jpg)
