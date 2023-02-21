@@ -28,7 +28,12 @@
    "price" : Number,       // Price of the donut
    "count" : Number,       // Count of donuts
    "image_path" : Buffer,  // Path to image of the donut
-   "name" : String         // String
+   "title" : String        // String
+   // If possible for newly added:
+   "id"  : Number,         // Every Donut has an unique id, e.g., 1, 2, 3, 4, 5, 6...
+   "description" : String  // The description for this donut
+   "calories" : String     // The calories for this donut
+   "category" : String     // One of ['featured', 'normal', 'new'], where to exhibit
 }
 ```
 
