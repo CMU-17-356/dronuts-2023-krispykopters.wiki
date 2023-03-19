@@ -57,7 +57,7 @@
    "customer" : Customer,  // Reference to Customer
    "donuts" : [Donut],     // List of donuts in order
    "location" : Coord,     // Delivery coordinates
-   "status" : String,      // placed, out for delivery or delivered
+   "status" : String,      // "Placed", "OutForDelivery" or "Delivered"
    "drone" : String,       // The Id of the drone for delivery
    "order_time" : Date     // Time of order
 }
